@@ -1,0 +1,28 @@
+/* Haven Rock header: "In Partnership With" + Prudential logo beside the Haven Rock logo.
+   Use of the Prudential logo and wording needs Prudential's approval. */
+.pru-hd{display:inline-flex;align-items:center;margin-left:4px}
+.pru-hd img{width:auto;filter:brightness(0) invert(1);opacity:.95}
+.pru-hd2{gap:13px}.pru-hd2 i{width:1px;height:34px;background:linear-gradient(#e9cc9c00,#e9cc9c,#e9cc9c00)}
+.pru-hd2>span{display:flex;flex-direction:column;align-items:flex-start;gap:5px}
+.pru-hd2 small{font:600 .46rem "Public Sans",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#e9cc9c;white-space:nowrap}
+.pru-hd2 img{height:14px}
+@media(min-width:1280px){
+ html.pru-hdc header nav>ul{gap:0}
+ html.pru-hdc header nav>ul>li>button,html.pru-hdc header nav>ul>li>a{padding-left:7px;padding-right:7px;font-size:.9375rem}
+ html.pru-hdc header nav>ul>li>button:after,html.pru-hdc header nav>ul>li>a:after{left:7px;right:7px}
+ html.pru-hdc header a[href$="/request-an-introduction"]{padding-left:16px;padding-right:16px;letter-spacing:.1em;margin-left:12px;font-size:.8125rem}
+ html.pru-hdc header a[href$="/request-an-introduction"] svg{display:none}
+}
+@media(min-width:1280px) and (max-width:1439px){
+ html.pru-hdc header nav>ul>li>button,html.pru-hdc header nav>ul>li>a{padding-left:5px;padding-right:5px;font-size:.875rem}
+ html.pru-hdc header nav>ul>li>button:after,html.pru-hdc header nav>ul>li>a:after{left:5px;right:5px}
+ html.pru-hdc header a[href$="/request-an-introduction"]{padding-left:14px;padding-right:14px;font-size:.75rem;letter-spacing:.08em;margin-left:8px}
+ .pru-hd2{gap:10px}.pru-hd2 img{height:13px}.pru-hd2 small{font-size:.42rem;letter-spacing:.16em}
+}
+@media(min-width:1280px) and (max-width:1365px){
+ html.pru-hdc header .relative>.container-site{padding-left:18px;padding-right:18px;gap:10px}
+ html.pru-hdc header nav>ul>li>button,html.pru-hdc header nav>ul>li>a{padding-left:4px;padding-right:4px;font-size:.84rem}
+ html.pru-hdc header nav>ul>li>button svg{width:14px;height:14px}
+ html.pru-hdc header a[href$="/request-an-introduction"]{padding-left:12px;padding-right:12px;font-size:.7rem;letter-spacing:.05em;margin-left:4px}
+}
+@media(max-width:767px){.pru-hd{margin-left:2px}.pru-hd2{gap:10px}.pru-hd2 i{height:28px}.pru-hd2 small{font-size:.42rem;letter-spacing:.18em}.pru-hd2 img{height:12px}}
