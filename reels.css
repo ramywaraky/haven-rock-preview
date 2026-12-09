@@ -56,3 +56,12 @@
 .rl-lb-v.rl-real{background:#000}
 .rl-lb-v.rl-real::after{display:none}
 .rl-lb-v video{display:block;width:100%;height:100%;object-fit:contain;background:#000}
+
+/* centered title, like the other sections */
+.rl-r1 .rl-top{justify-content:flex-end;margin:28px 0 22px}
+@media(max-width:767px){.rl-r1 .rl-top{display:none}.rl-r1 .rl-row{margin-top:34px}}
+
+/* keep white / cream alternating after the new section */
+.rl-sec{border-top:0}
+main>.rl-sec+section{background-color:#f8f6f1!important}
+main>.rl-sec+section+section{background-color:#fff!important}

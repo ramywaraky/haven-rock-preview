@@ -22,10 +22,16 @@ function head(extra){
  return '<p class="rl-eb">Video Insights</p><h2 class="rl-h2">Watch. Learn. Plan.</h2>'+
  '<p class="rl-lead">Short videos on the planning topics we help clients think through.</p>'+(extra||'');
 }
+function headC(){
+ var w=['Watch.','Learn.','Plan.'];
+ return '<div class="mx-auto max-w-2xl text-center"><p class="eyebrow mb-3"><span class="eyebrow-in" style="--d:0ms">Video Insights</span></p>'+
+  '<h2 class="text-h2">'+w.map(function(x,i){var t=i===w.length-1?'<span class="shine">'+x+'</span>':x;return '<span><span class="word"><span style="--d:'+(120+i*70)+'ms">'+t+'</span></span>'+(i<w.length-1?' ':'')+'</span>'}).join('')+'</h2>'+
+  '<p class="mt-4 text-lead text-ink-600">Short videos on the planning topics we help clients think through.</p></div>';
+}
 var ARW='<div class="rl-arw"><button type="button" class="rl-prev" aria-label="Previous reels"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="rl-next" aria-label="Next reels"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>';
 var BUILD={
  R1:function(){
-  return '<div class="container-site"><div class="rl-top"><div>'+head()+'</div>'+ARW+'</div>'+
+  return '<div class="container-site">'+headC()+'<div class="rl-top">'+ARW+'</div>'+
    '<div class="rl-row">'+R.map(function(r,i){return card(r,i)}).join('')+'</div></div>';
  }
 };
@@ -55,7 +61,7 @@ function apply(){
  if(have)return;
  var t=document.getElementById('difference-title'),after=t&&t.closest('main>section');
  if(!after)return;
- var s=document.createElement('section');s.className='rl-sec rl-r1';s.setAttribute('aria-label','Video Insights');
+ var s=document.createElement('section');s.className='rl-sec rl-r1';s.setAttribute('aria-label','Video Insights');s.setAttribute('data-inview','false');if('IntersectionObserver' in window)new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){s.setAttribute('data-inview','true');o.disconnect()}})},{threshold:.2}).observe(s);else s.setAttribute('data-inview','true');
  s.innerHTML=BUILD.R1();after.after(s);wire(s);
 }
 function start(){apply();setInterval(apply,500);}
