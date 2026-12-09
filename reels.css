@@ -1,0 +1,58 @@
+/* Haven Rock: Reels video section (swipe row) */
+.rl-sec{background:#fff;padding:80px 0;border-top:1px solid #efe8db;overflow:hidden}
+@media(min-width:768px){.rl-sec{padding:112px 0}}
+.rl-eb{margin:0 0 12px;font:600 .8125rem/1.4 "Public Sans",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#7e5a2e}
+.rl-h2{margin:0;font:500 clamp(1.9rem,4.2vw,2.5rem)/1.15 "Libre Caslon Text",Georgia,serif;text-transform:uppercase;color:#000}
+.rl-lead{margin:14px 0 0;max-width:30rem;color:#4a5553;font:400 1.02rem/1.65 "Public Sans",system-ui,sans-serif}
+/* card */
+.rl-card{position:relative;display:block;flex:0 0 auto;width:100%;aspect-ratio:9/16;padding:0;border:0;border-radius:18px;overflow:hidden;cursor:pointer;text-align:left;color:#fff;font-family:"Public Sans",system-ui,sans-serif;box-shadow:0 18px 40px -24px rgba(30,29,27,.55);transition:transform .35s ease,box-shadow .35s ease;isolation:isolate}
+.rl-card:hover{transform:translateY(-4px);box-shadow:0 26px 50px -24px rgba(30,29,27,.6)}
+.rl-card:focus-visible{outline:3px solid #cc9d62;outline-offset:3px}
+.rl-ta{background:linear-gradient(160deg,#e9dcc6 0%,#c9a77a 55%,#7e5a2e 100%)}
+.rl-tb{background:linear-gradient(160deg,#dfe3df 0%,#9aa7a3 55%,#3f4a48 100%)}
+.rl-tc{background:linear-gradient(160deg,#f1e6d2 0%,#d8b483 50%,#8b6a3e 100%)}
+.rl-td{background:linear-gradient(160deg,#e4ddd2 0%,#a99a86 55%,#4b4238 100%)}
+.rl-te{background:linear-gradient(160deg,#ece3d6 0%,#bfa48a 55%,#6d5544 100%)}
+.rl-tf{background:linear-gradient(160deg,#e2e2dc 0%,#a8a596 55%,#4e4c43 100%)}
+.rl-card::after,.rl-lb-v::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(20,19,17,.72) 0%,rgba(20,19,17,0) 48%)}
+.rl-mono{position:absolute;top:14px;left:14px;width:30px;height:30px;border-radius:8px;background:rgba(255,255,255,.92);display:grid;place-items:center}
+.rl-mono img{width:20px;height:20px;object-fit:contain}
+.rl-ic{position:absolute;top:16px;right:14px;width:22px;height:22px;fill:none;stroke:#fff;stroke-width:1.6;opacity:.9}
+.rl-ic .f{fill:#fff;stroke:none}
+.rl-play{position:absolute;left:50%;top:46%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:rgba(255,255,255,.94);display:grid;place-items:center;box-shadow:0 8px 24px -8px rgba(0,0,0,.45);transition:transform .3s}
+.rl-play svg{width:24px;height:24px;fill:#7e5a2e;margin-left:3px}
+.rl-card:hover .rl-play{transform:scale(1.08)}
+.rl-play.big{width:76px;height:76px;margin:-38px 0 0 -38px}.rl-play.big svg{width:30px;height:30px}
+.rl-cap{position:absolute;left:16px;right:16px;bottom:16px}
+.rl-cap small{display:block;margin-bottom:4px;font-size:.62rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#e9cc9c}
+.rl-cap b{display:block;font:500 1.05rem/1.25 "Libre Caslon Text",Georgia,serif}
+/* arrows */
+.rl-arw{display:none;gap:10px}
+.rl-arw button{width:46px;height:46px;border-radius:50%;border:1px solid #d9cdb8;background:#fff;display:grid;place-items:center;cursor:pointer;transition:background .2s,border-color .2s}
+.rl-arw button:hover{background:#1e1d1b;border-color:#1e1d1b}
+.rl-arw svg{width:18px;height:18px;fill:none;stroke:#1e1d1b;stroke-width:1.8}
+.rl-arw button:hover svg{stroke:#fff}
+/* R1: swipe row */
+.rl-top{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:34px}
+@media(min-width:768px){.rl-arw{display:flex}}
+.rl-row{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px 2px 14px;margin:0 -2px}
+.rl-row::-webkit-scrollbar{display:none}
+.rl-r1 .rl-card{width:68vw;max-width:250px;scroll-snap-align:start}
+@media(min-width:768px){.rl-r1 .rl-card{width:calc((100% - 54px)/4);max-width:none}}
+@media(min-width:1280px){.rl-r1 .rl-card{width:calc((100% - 72px)/5)}}
+/* lightbox */
+.rl-lb{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:20px;background:rgba(20,19,17,.78);backdrop-filter:blur(4px);animation:rlf .25s ease}
+@keyframes rlf{from{opacity:0}}
+.rl-lb-in{position:relative;width:min(380px,100%)}
+.rl-lb-v{position:relative;isolation:isolate;aspect-ratio:9/16;max-height:82vh;margin:0 auto;border-radius:20px;overflow:hidden;color:#fff;font-family:"Public Sans",system-ui,sans-serif}
+.rl-lb-n{position:absolute;left:0;right:0;top:calc(46% + 50px);text-align:center;font-size:.78rem;letter-spacing:.06em;color:rgba(255,255,255,.9)}
+.rl-x{position:absolute;top:-46px;right:0;width:38px;height:38px;border-radius:50%;border:0;background:#fff;color:#1e1d1b;font:400 24px/1 system-ui;cursor:pointer}
+/* real videos */
+.rl-pos,.rl-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;background:#1e1d1b}
+.rl-vid{opacity:0;transition:opacity .35s}
+.rl-card.vp .rl-vid{opacity:1}
+.rl-card.vp .rl-play{opacity:0;transform:scale(.85)}
+.rl-play{transition:transform .3s,opacity .3s}
+.rl-lb-v.rl-real{background:#000}
+.rl-lb-v.rl-real::after{display:none}
+.rl-lb-v video{display:block;width:100%;height:100%;object-fit:contain;background:#000}
