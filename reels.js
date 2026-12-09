@@ -23,10 +23,10 @@ function head(extra){
  '<p class="rl-lead">Short videos on the planning topics we help clients think through.</p>'+(extra||'');
 }
 function headC(){
- var w=['Watch.','Learn.','Plan.'];
- return '<div class="mx-auto max-w-2xl text-center"><p class="eyebrow mb-3"><span class="eyebrow-in" style="--d:0ms">Video Insights</span></p>'+
+ var w=['Beyond','the','Numbers.'];
+ return '<div class="mx-auto max-w-2xl text-center"><p class="eyebrow mb-3"><span class="eyebrow-in" style="--d:0ms">Wealth in Focus</span></p>'+
   '<h2 class="text-h2">'+w.map(function(x,i){var t=i===w.length-1?'<span class="shine">'+x+'</span>':x;return '<span><span class="word"><span style="--d:'+(120+i*70)+'ms">'+t+'</span></span>'+(i<w.length-1?' ':'')+'</span>'}).join('')+'</h2>'+
-  '<p class="mt-4 text-lead text-ink-600">Short videos on the planning topics we help clients think through.</p></div>';
+  '<p class="mt-4 text-lead text-ink-600">Short videos on the stories, strategies, and insights behind a more informed financial future.</p></div>';
 }
 var ARW='<div class="rl-arw"><button type="button" class="rl-prev" aria-label="Previous reels"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="rl-next" aria-label="Next reels"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>';
 var BUILD={
@@ -61,7 +61,7 @@ function apply(){
  if(have)return;
  var t=document.getElementById('difference-title'),after=t&&t.closest('main>section');
  if(!after)return;
- var s=document.createElement('section');s.className='rl-sec rl-r1';s.setAttribute('aria-label','Video Insights');s.setAttribute('data-inview','false');if('IntersectionObserver' in window)new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){s.setAttribute('data-inview','true');o.disconnect()}})},{threshold:.2}).observe(s);else s.setAttribute('data-inview','true');
+ var s=document.createElement('section');s.className='rl-sec rl-r1';s.setAttribute('aria-label','Wealth in Focus');s.setAttribute('data-inview','false');if('IntersectionObserver' in window)new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){s.setAttribute('data-inview','true');o.disconnect()}})},{threshold:.2}).observe(s);else s.setAttribute('data-inview','true');
  s.innerHTML=BUILD.R1();after.after(s);wire(s);
 }
 function start(){apply();setInterval(apply,500);}
