@@ -65,3 +65,4 @@
 .rl-sec{border-top:0}
 main>.rl-sec+section{background-color:#f8f6f1!important}
 main>.rl-sec+section+section{background-color:#fff!important}
+.rl-fit .rl-top{display:none}.rl-fit .rl-row{justify-content:center;margin-top:34px}

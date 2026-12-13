@@ -7,8 +7,7 @@ var MONO=new URL('brand/hr-monogram.png',base).href;
 var MED=function(f){return new URL('media/'+f,base).href};
 var R=[
  ['Retirement Planning','a','reel-1'],['Retirement Planning','d','reel-2'],
- ['Estate Planning','b','reel-1'],['Tax Efficiency Planning','c','reel-2'],
- ['Wealth Management','d','reel-1'],['Long-Term Care Analysis','e','reel-2'],['Business Succession','f','reel-1']
+ ['Business Succession','b','reel-3'],['Retirement Planning','c','reel-4']
 ];
 var PLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>';
 var ICON='<svg viewBox="0 0 24 24" aria-hidden="true" class="rl-ic"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M3 8.5h18M8.5 3l3 5.5M14.5 3l3 5.5"/><path d="M10 12v5l4.3-2.5z" class="f"/></svg>';
@@ -49,7 +48,7 @@ function hov(s){
  s.addEventListener('mouseover',function(e){var c=e.target.closest('.rl-card'),v=c&&c.querySelector('.rl-vid');if(v&&v.paused){v.preload='auto';v.play().then(function(){c.classList.add('vp')}).catch(function(){})}});
  s.addEventListener('mouseout',function(e){var c=e.target.closest('.rl-card'),v=c&&c.querySelector('.rl-vid');if(v&&!c.contains(e.relatedTarget)){v.pause();c.classList.remove('vp')}});
 }
-function wire(s){hov(s);
+function wire(s){hov(s);(function(){var row=s.querySelector('.rl-row');function fit(){if(row)s.classList.toggle('rl-fit',row.scrollWidth<=row.clientWidth+2)}fit();addEventListener('resize',fit);setTimeout(fit,600)})();
  s.addEventListener('click',function(e){
   var c=e.target.closest('.rl-card');if(c){e.preventDefault();[].forEach.call(s.querySelectorAll('.rl-vid'),function(v){v.pause()});lightbox(+c.dataset.i);return;}
   var a=e.target.closest('.rl-prev,.rl-next');if(a){var row=s.querySelector('.rl-row'),w=row.querySelector('.rl-card').offsetWidth+18;row.scrollBy({left:a.classList.contains('rl-next')?w*2:-w*2,behavior:'smooth'});}
