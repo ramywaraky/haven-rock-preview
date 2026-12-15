@@ -7,7 +7,8 @@ var MONO=new URL('brand/hr-monogram.png',base).href;
 var MED=function(f){return new URL('media/'+f,base).href};
 var R=[
  ['Retirement Planning','a','reel-1'],['Retirement Planning','d','reel-2'],
- ['Business Succession','b','reel-3'],['Retirement Planning','c','reel-4']
+ ['Business Succession','b','reel-3'],['Retirement Planning','c','reel-4'],
+ ['Wealth Management','e','reel-5']
 ];
 var PLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>';
 var ICON='<svg viewBox="0 0 24 24" aria-hidden="true" class="rl-ic"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M3 8.5h18M8.5 3l3 5.5M14.5 3l3 5.5"/><path d="M10 12v5l4.3-2.5z" class="f"/></svg>';
